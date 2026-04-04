@@ -1,0 +1,46 @@
+# Node
+node_modules/
+dist/
+
+# Python
+__pycache__/
+*.py[cod]
+*.ipynb_checkpoints
+
+# System
+.DS_Store
+
+# Environment
+.env
+.env.*
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# VS Code
+.vscode/
+
+# Mac junk
+Icon?
+
+# Everything temporary
+*.log
+*.tmp
+*.bak
+
+# Prevent accidentally committing compressed archives or secrets
+*.zip
+*.key
+*.pem
+# ── ignore local dev junk ─────────────────────────────
+**/node_modules/
+dev/
+onering/
+thefivebranches/*/dev/
+# ignore images that shouldn't live in git history
+*.png
+**/node_modules/
+*.DS_Store
+
