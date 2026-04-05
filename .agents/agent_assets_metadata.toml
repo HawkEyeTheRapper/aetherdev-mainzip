@@ -1,0 +1,56 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "cUEABL4C36DPNt6gClEmh"
+uri = "file://aetherdev-dashboard/src/assets/hero-bg.png"
+type = "image"
+title = "Dark mystical glowing background"
+
+[[generated]]
+id = "fA91Uc0XH_WOtR7hlQ01S"
+uri = "file://aetherdev-dashboard/src/assets/branch-expression.png"
+type = "image"
+title = "Two intertwined ancient trees"
+
+[[generated]]
+id = "0Lyt6ge5cUM0-HX7mNN60"
+uri = "file://aetherdev-dashboard/src/assets/branch-resistance.png"
+type = "image"
+title = "Glowing flame in darkness"
+
+[[generated]]
+id = "bQo8-pYaw2HtBWoKXKHkW"
+uri = "file://aetherdev-dashboard/src/assets/branch-intelligence.png"
+type = "image"
+title = "Glowing ethereal core"
+
+[[generated]]
+id = "IGY6Dlf3hpe-HoImS1Lhf"
+uri = "file://aetherdev-dashboard/src/assets/branch-liberation.png"
+type = "image"
+title = "Dark ascending pathway"
+
+[[generated]]
+id = "Phw7H-97PH7yPeqabTZ2p"
+uri = "file://aetherdev-dashboard/src/assets/branch-initiation.png"
+type = "image"
+title = "Sacred ritual fire"
+
+[[generated]]
+id = "Ju8NKkMXnr6zPSlAvWQAg"
+uri = "file://aetherdev-dashboard/src/assets/branch-community.png"
+type = "image"
+title = "Glowing embers pulse"
+
+[[generated]]
+id = "sYjz2UC61s3zMl0oY-PvJ"
+uri = "file://aetherdev-dashboard/src/assets/mixtape-bg.png"
+type = "image"
+title = "Dark textured paper archive"
+
+[[generated]]
+id = "gqSttcyxoPLRt64r0uTpi"
+uri = "file://aetherdev-dashboard/src/assets/atlas-bg.png"
+type = "image"
+title = "Ancient glowing map"
