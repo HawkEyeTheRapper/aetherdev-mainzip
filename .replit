@@ -36,3 +36,8 @@ externalPort = 80
 [postMerge]
 path = "scripts/post-merge.sh"
 timeoutMs = 120000
+
+[deployment]
+deploymentTarget = "static"
+build = ["bash", "-c", "cd aetherdev-dashboard && npm run build"]
+publicDir = "aetherdev-dashboard/dist"
